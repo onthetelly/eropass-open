@@ -2,9 +2,9 @@
   "applinks": {
     "details": [
       {
-        "appIDs": ["6R5QCA9N7W.com.paradigmnetmedia.eropasslinktest"],
+        "appIDs": ["6R5QCA9N7W.com.paradigmnetmedia.eropassid"],
         "components": [
-          { "/": "/v2", "comment": "EroPass Link Test, a throwaway test app. Only /v2." }
+          { "/": "/v2", "comment": "The EroPass app. Only /v2." }
         ]
       }
     ]
